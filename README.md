@@ -6,6 +6,13 @@
 
 ---
 
+### 💼 Experience
+
+- **Lead Full-Stack Developer**, Excellence Estate LLC (Juice Bunny), *2026 – Present*
+- **Freelance Full-Stack Developer**, direct clients & agency subcontracts, *2024 – Present*
+- **Senior Blockchain & Full Stack Developer**, ChainForge Labs, *2022 – Present*: node infrastructure across Ethereum and Solana, real-time validator dashboards, REST/GraphQL APIs bridging RPC data to dApps
+- **Full Stack Web3 Developer**, NexBlock Technologies, *2020 – 2022*: DeFi interfaces with React and Web3.js, Bitcoin and EVM node deployments, Node.js/Express backend services
+
 ### 🚀 What I've built
 
 | Project | What it is | Stack |
