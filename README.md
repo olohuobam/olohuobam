@@ -52,6 +52,6 @@ I learn fast and I don't have a favourite language. I care about getting the pro
 **Cloud:** AWS, Docker, Linux, Vercel, Cloudflare  
 **SEO since 2019:** keyword research, competitor analysis, technical SEO
 
-🎓 B.Tech. Computer Science, Federal University of Technology Akure, expected 2027
+🎓 B.Tech. Computer Science, Federal University of Technology Akure, expected 2028
 
 📫 Open to backend and AI work, and to a six-month industrial training placement in 2027.
