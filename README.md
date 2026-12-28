@@ -1,6 +1,6 @@
 # Hi, I'm Obam Olohu 👋
 
-**International developer in Nigeria.** I build products, bring them to market, help them sell and keep their payments secure. My clients are in the US, Dubai and Nigeria.
+**International developer in Nigeria.** I build products, bring them to market, help them sell and keep their payments secure. My clients are in the US, Denmark, Dubai and Nigeria.
 
 🌐 [Portfolio](https://olohuobam.github.io/obam_resume_/) | 📄 [Resume](https://olohuobam.github.io/obam_resume_/Obam-Olohu-Resume.pdf) | 💼 [LinkedIn](https://www.linkedin.com/in/obamolohu/) | ✉️ olohuobam@gmail.com
 
@@ -19,6 +19,7 @@
 | **[NUMOREÉ](https://numoree.com)** | Built a US marketplace for premium phone numbers | Next.js, Prisma, PostgreSQL, Stripe |
 | **[Butterfly SZN](https://butterflyszn.com)** | Built an AI-personalised PDF: quiz, payment, AI writing, email delivery | Shopify, Claude API, Supabase, Klaviyo |
 | **[ApprovedIn](https://approvedin.com)** | Worked on a compliance platform for Florida community associations | Base44, Stripe, Twilio, Resend |
+| **[Casinoaftaler.dk](https://casinoaftaler.dk) (18+)** | Backend engineer for six months at a Danish casino comparison guide | Backend |
 | **[Maharat](https://www.maharat.com/ar/)** | Worked on payments for an Arabic online learning platform | Stripe |
 | **[Maharat Mechanical Works](https://maharatmechanicalworks.com)** | Worked on the website of a car repair garage in Dubai | WordPress, Elementor |
 | **[Marvy Global Digital Hub](https://marvyglobaldigitalhub.com)** | Built the website for an online tutoring business | Next.js, Vercel |
