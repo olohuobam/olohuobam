@@ -41,6 +41,7 @@ I learn fast and I don't have a favourite language. I care about getting the pro
 
 - **Lead Full-Stack Developer**, Excellence Estate LLC, *2026 to present*
 - **Reviewer**, Mercor, *2026*
+- **Backend Engineer**, Casinoaftaler.dk, Denmark, *six months*
 - **Freelance Full-Stack Developer**, direct clients and agencies, *2024 to present*
 - **Senior Blockchain and Full-Stack Developer**, ChainForge Labs, *2022 to present*
 - **Full-Stack Web3 Developer**, NexBlock Technologies, *2020 to 2022*
